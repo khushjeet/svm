@@ -328,6 +328,7 @@ Route::post('/appointment-enquiry', [AppointmentEnquiryController::class, 'store
 Route::get('students/{id}/download', [StudentController::class, 'downloadPdf'])
     ->name('students.download');
 
+Route::get('/deploy-test', fn () => 'CI/CD working perfectly!');
 
 
 
